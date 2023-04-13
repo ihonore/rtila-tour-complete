@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Amazon-RTILA-Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link href="assets/css/bootstrap.css" type="text/css" rel="stylesheet">
+  <link href="assets/css/style.css" type="text/css" rel="stylesheet">
+  <link href="assets/css/responsive.css" type="text/css" rel="stylesheet">
+  <link href="assets/css/amazon-styles.css" type="text/css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="whole-container">
+    <div class="panel-btns">
+      <div class="panelArea inspect-btn">
+        <button class="open-panel-btn"><img src="assets/images/close-bottom.png" alt=""></button>
+        <h6>INSPECTION</h6>
+        <button><img src="assets/images/iconsGear.png" alt=""></button>
+        <button><img src="assets/images/minus.png" alt=""></button>
+        <button><img src="assets/images/full.png" alt=""></button>
+      </div>
+
+      <div class="panelArea gray">
+        <button class="open-panel-btn"><img src="assets/images/close-bottom.png" alt=""></button>
+        <h6>AUTOMATION</h6>
+        <button><img src="assets/images/iconsGear.png" alt=""></button>
+        <button><img src="assets/images/minus.png" alt=""></button>
+        <button><img src="assets/images/full.png" alt=""></button>
+      </div>
+    </div>
+
+    <!-- ======================= AMAZON START   =============================== -->
+    <div class="amazon-content">
+      <nav class="navbar-color">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-2">
+              <div class="navbar-header">
+                <!-- <a class="navbar-brand sb_tgl" href="#">
+                  <div class="toggal_line"></div>
+                  <div class="toggal_line"></div>
+                  <div class="toggal_line"></div>
+                </a> -->
+                <a class="navbar-brand sb_logo" href="#"><img src="assets/img/image20.png" alt="emart" /></a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <form class="sb_search_bar" action="/action_page.php">
+                <div class="input-group sb_search">
+                  <div class="input-group-btn">
+                    <button type="button" class="btn dropdown-toggle sb_search_drop search_drop_bg_color"
+                      data-toggle="dropdown">
+                      <span id="search_concept">All</span> <span class="caret"></span>
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li><a href="#contains">Options</a></li>
+                      <li class="divider"></li>
+                      <li><a href="#all">All</a></li>
+                    </ul>
+                  </div>
+                  <input type="hidden" name="search_param" value="all" id="search_param">
+                  <input type="text" class="form-control sb_search_drop" name="x">
+                  <span class="input-group-btn search_btn_bg">
+                    <button class="btn sb_search_drop search_btn_bg bg-primary" type="button"><span
+                        class="glyphicon glyphicon-search"></span></button>
+                  </span>
+                </div>
+              </form>
+            </div>
+            <div class="col-md-4">
+              <div class="row">
+                <div class="col-md-2">
+                  <div class="dropdown sb_lang_dd">
+                    <button class="dropbtn">
+                      <span class="icp-nav-flag icp-nav-flag-us"></span>
+                      <span><i class="fa fa-caret-down align"></i></span>
+                    </button>
+                    <div class="dropdown-content">
+                      <p class="p_change_lng">Change Language</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="signin_block">
+                    <div class="signup_account">
+                      <span class="acc_txt_1">Hello, Sign in</span>
+                      <span class="acc_txt_2">Account &amp; Lists<i class="fa fa-caret-down align"></i></span>
+                      </span>
+                    </div>
+                    <div class="signup_content_card card">
+                      <a class="signin_link" rel="nofollow">
+                        <span class="sign_in_btn">Sign In</span></a>
+                      <div class="new_cus_p">
+                        New customer? <a>Start here.</a>
+                      </div>
+                      <div class="row signin_cln_padding">
+                        <div class="col-md-6">
+                          <div class="signin_clm_heading">Your Lists</div>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Create a List</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Find a List or
+                              Registry</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Find a Gift</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Save Items from the
+                              Web</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Wedding Registry</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Baby Registry</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Friends & Family
+                              Gifting</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">AmazonSmile Charity
+                              Lists</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Pantry Lists</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Hearts</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Explore Idea
+                              Lists</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Explore Showroom</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Take the Home Style
+                              Quiz</span></a>
+
+                        </div>
+                        <div class="col-md-6">
+                          <div class="signin_clm_heading">Your Account</div>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Account</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Orders</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your
+                              Recommendations</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Subscribe & Save
+                              Items</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Memberships &
+                              Subscriptions</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Service
+                              Requests</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Garage</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Fanshop</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Pets</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Content and
+                              Devices</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Music
+                              Library</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Amazon
+                              Drive</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Prime Video</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Kindle
+                              Unlimited</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Watchlist</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Video Purchases &
+                              Rentals</span></a>
+                          <a href="#" class="signin_clm_link"><span class="link_signin_text">Your Android Apps &
+                              Devices</span></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="return_div">
+                    <span class="acc_txt_1 ">Returns</span><br>
+                    <span class="acc_txt_2 ">& Orders</span>
+                  </div>
+                </div>
+                <div class="col-md-3">
+                  <div class="cart_icon_div">
+
+                    <div class="cart_icon"></div>
+                    <span class="cart_txt_2">Cart</span>
+                    <span id="nav-cart-count" aria-hidden="true" class="nav-cart-count nav-cart-0">0</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <nav class="second_nav">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-1">
+              <div class="loc_div">
+                <div class="location_icon"></div>
+                <span class="acc_txt_1 loc_text">Deliver to</span>
+                <span class="acc_txt_2 loc_text">World</span>
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div class="s_nav_links">
+                <a class="s_links" href="#">Today's Deals</a>
+                <a class="s_links" href="#">Customer Service</a>
+                <a class="s_links" href="#">Gift Cards</a>
+                <a class="s_links" href="#">Registry</a>
+                <a class="s_links" href="#">Sell</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- NAV END------ -->
+      <div class="products-section ">
+        <div class="row">
+          <div class="col-md-1"></div>
+          <div class="col-md-11">
+            <div class="container-fluid">
+
+              <div class="row">
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe1.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">PUMA Unisex-Adult Axelion Cross-Trainer</h4>
+                      <h3 class="price"><sup>$</sup>58<sup>99</sup> </h3>
+                      <h4 class="discount">$70.00</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe2.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">New Balance Men's Made in Us 990 V5 Sneaker</h4>
+                      <h3 class="price"><sup>$</sup>120<sup>99</sup> </h3>
+                      <h4 class="discount">$150.99</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe3.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">Etnies Men's Jameson 2 ECO Skateboarding Shoe</h4>
+                      <h3 class="price"><sup>$</sup>67<sup>74</sup> </h3>
+                      <h4 class="discount">$98.40</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe4.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">Timberland Men's Groveton LTT Chukka Leather & Fabric Sneaker</h4>
+                      <h3 class="price"><sup>$</sup>78<sup>95</sup> </h3>
+                      <h4 class="discount">$105.00</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe5.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">Cole Haan Men's Grand Crosscourt Wingtip Sneaker</h4>
+                      <h3 class="price"><sup>$</sup>149<sup>45</sup> </h3>
+                      <h4 class="discount">$200.00</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe6.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">Allen Edmonds Men's Alpha Lace-up Sneaker</h4>
+                      <h3 class="price"><sup>$</sup>61<sup>00</sup> </h3>
+                      <h4 class="discount">$70.98</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe7.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">HARLEY-DAVIDSON FOOTWEAR Men's Roarke-m</h4>
+                      <h3 class="price"><sup>$</sup>97<sup>00</sup> </h3>
+                      <h4 class="discount">$102.40</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                  <div class="product-card">
+                    <div class="card-img">
+                      <img class="product-img" src="./assets/img/shoe8.png" alt="">
+                    </div>
+                    <div class="card-bottom">
+                      <h4 class="title">Timberland Men's Groveton LTT Chukka Leather & Fabric Sneaker</h4>
+                      <h3 class="price"><sup>$</sup>58<sup>00</sup> </h3>
+                      <h4 class="discount">$65.20</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <section class="section_container">
+        <div class="center_div">
+          <div>
+            <small>See personalized recommendations</small>
+          </div>
+          <a class="signinbtn" href="">Sign in</a>
+        </div>
+      </section>
+
+      <section class="section_container">
+        <div class="center_div_back_top">
+          <p class="back-to-top">Back to top</p>
+        </div>
+      </section>
+
+      <section class="first-footer-sec">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3">
+              <p class="footer-clm-heading">Get to Know Us</p>
+              <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-link" href="#">Careers</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Blog</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">About Amazon</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Investor Relations</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Amazon Devices</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Amazon Tours</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3">
+              <p class="footer-clm-heading">Make Money with Us</p>
+              <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-link" href="#">Sell products on Amazon</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Sell apps on Amazon</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Become an Affiliate</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Advertise Your Products</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Self-Publish with Us</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Host an Amazon Hub</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">See More Make Money with Us</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3">
+              <p class="footer-clm-heading">Amazon Payment Products</p>
+              <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-link" href="#">Amazon Business Card</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Shop with Points</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Reload Your Balance</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Amazon Currency Converter</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3">
+              <p class="footer-clm-heading">Let Us Help You</p>
+              <ul class="footer-ul">
+                <li class="footer-li"><a class="footer-link" href="#">Amazon and COVID-19</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Your Account</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Your Orders</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Shipping Rates & Policies</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Returns & Replacements</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Manage Your Content and Devices</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Amazon Assistant</a></li>
+                <li class="footer-li"><a class="footer-link" href="#">Help</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-line"></div>
+        <div class="container footer-after-clm">
+          <div class="row">
+            <div class="col-md-5 footer-lg-img"><img src="assets/img/image20.png" alt="emart"></div>
+            <div class="col-md-7 footer-strip-2">
+              <div class="footer-globe-img"></div><a href="" class="footer-strip-a-1"> English</a>
+              <a href="" class="footer-strip-a-2">
+                <div>$ USD - U.S. Dollar</div>
+              </a>
+              <a href="" class="footer-strip-a-3"><span class="footer-flag-img"></span>&nbsp; United States</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="second-footer-sec">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-2">
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Music</span><br>
+                  <span class="sec-title-foo">Stream millions <br> of songs</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Alexa</span><br>
+                  <span class="sec-title-foo">Actionable Analytics <br> for the Web</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Rapids</span><br>
+                  <span class="sec-title-foo">Fun stories for <br> kids on the go</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">CreateSpace</span><br>
+                  <span class="sec-title-foo">Indie Print Publishing <br> Made Easy</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">IMDbPro</span><br>
+                  <span class="sec-title-foo">Get Info Entertainment <br> Professionals Need</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Ring</span><br>
+                  <span class="sec-title-foo">Smart Home <br> Security Systems</span>
+                </a>
+              </div>
+
+
+            </div>
+            <div class="col-md-2">
+
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Advertising</span><br>
+                  <span class="sec-title-foo">Find, attract, and <br> engage customers</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Sell on Amazon</span><br>
+                  <span class="sec-title-foo">Start a Selling <br> Account</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Web Services</span><br>
+                  <span class="sec-title-foo">Scalable Cloud <br> Computing Services</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">DPReview</span><br>
+                  <span class="sec-title-foo">Digital <br> Photography</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Kindle Direct Publishing</span><br>
+                  <span class="sec-title-foo">Indie Digital Publishing <br> Made Easy</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">eero WiFi</span><br>
+                  <span class="sec-title-foo">Stream 4K Video<br> in Every Room</span>
+                </a>
+              </div>
+
+            </div>
+            <div class="col-md-2">
+
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Drive</span><br>
+                  <span class="sec-title-foo">Cloud storage <br> from Amazon</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Business</span><br>
+                  <span class="sec-title-foo">Everything For<br> Your Business</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Audible</span><br>
+                  <span class="sec-title-foo">Listen to Books & Original<br> Audio Performances</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">East Dane</span><br>
+                  <span class="sec-title-foo">Designer Men's<br> Fashion</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Prime Video Direct</span><br>
+                  <span class="sec-title-foo">Video Distribution<br> Made Easy</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Neighbors App </span><br>
+                  <span class="sec-title-foo">Real-Time Crime<br> & Safety Alerts</span>
+                </a>
+              </div>
+
+            </div>
+            <div class="col-md-2">
+
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">6pm</span><br>
+                  <span class="sec-title-foo">Score deals<br> on fashion brands</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">AmazonGlobal</span><br>
+                  <span class="sec-title-foo">Ship Orders<br> Internationally</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Book Depository</span><br>
+                  <span class="sec-title-foo">Books With Free<br> Delivery Worldwide</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Fabric</span><br>
+                  <span class="sec-title-foo">Sewing, Quilting<br> & Knitting</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Shopbop</span><br>
+                  <span class="sec-title-foo">Designer<br> Fashion Brands</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Subscription Boxes</span><br>
+                  <span class="sec-title-foo">Top subscription boxes – right to your door</span>
+                </a>
+              </div>
+
+            </div>
+            <div class="col-md-2">
+
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">AbeBooks</span><br>
+                  <span class="sec-title-foo">Books, art<br> & collectibles</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Home Services</span><br>
+                  <span class="sec-title-foo">Experienced Pros<br> Happiness Guarantee</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Box Office Mojo</span><br>
+                  <span class="sec-title-foo">Find Movie<br> Box Office Data</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Goodreads</span><br>
+                  <span class="sec-title-foo">Book reviews<br> & recommendations</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Woot!</span><br>
+                  <span class="sec-title-foo">Deals and <br> Shenanigans</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">PillPack</span><br>
+                  <span class="sec-title-foo">Pharmacy Simplified</span>
+                </a>
+              </div>
+
+            </div>
+            <div class="col-md-2">
+
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">ACX </span><br>
+                  <span class="sec-title-foo">Audiobook Publishing<br> Made Easy</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Ignite</span><br>
+                  <span class="sec-title-foo">Sell your original<br> Digital Educational</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">ComiXology</span><br>
+                  <span class="sec-title-foo">Thousands of<br> Digital Comics</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">IMDb</span><br>
+                  <span class="sec-title-foo">Movies, TV<br> & Celebrities</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Zappos</span><br>
+                  <span class="sec-title-foo">Shoes &<br> Clothing</span>
+                </a>
+              </div>
+              <div class="footer-sec-clm-heading">
+                <a href="" class="seco-foo-link">
+                  <span class="fir-title-foo">Amazon Second Chance</span><br>
+                  <span class="sec-title-foo">Pass it on, trade it in,<br> give it a second life</span>
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================= AMAZON END   =============================== -->
+
+
+    <!-- ~~~~~ Left panel start   ~~~~~~~ -->
+
+    <div class="panel-modal">
+      <div class="leftPanel col-md-4">
+        <div class="well message text-center">
+          <p>No dataset has been found</p>
+          <button class="btn btn-primary" id="addDataset">+ Add Dataset</button>
+        </div>
+        <div class="panel-dynamic">
+          <div class="tabingArea">
+            <ul class="nav nav-tabs">
+              <li class="active">
+                <span class="filesArea badge"><img src="assets/images/files.png" alt=""></span>
+                <a href="#datasheet" data-toggle="tab" aria-expanded="true">Dataset #1 (list)</a>
+                <span class="close badge"><img src="assets/images/close.png" alt=""></span>
+              </li>
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane fade active in" id="datasheet">
+                <div class="well">
+                  <div class="countData">
+                    <span class="filesArea badge"><img src="assets/images/files.png" alt=""></span>
+                    <span class="counter">0</span>
+                    <span class="close badge"><img src="assets/images/close.png" alt=""></span>
+                  </div>
+                  <div class="countData" style="background:rgb(52, 170, 52)">
+                    +
+                    <span class="close badge"><img src="assets/images/close.png" alt=""></span>
+                  </div>
+                </div>
+                <form class="" method="post">
+                  <div class="form-group">
+                    <input type="text" class="form-control" placeholder="CSS Selector" id="cssSelector">
+                  </div>
+                  <div class="input-group">
+                    <input type="text" class="form-control" value="Property 1">
+                    <span class="input-group-btn">
+                      <button class="btn btn-default" type="button"><img src="assets/images/close.png" alt="">
+                        Clear</button>
+                    </span>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <ul class="nav nav-tabs">
+              <li class="active"><a href="#advanced" data-toggle="tab" aria-expanded="true">Advanced</a></li>
+              <li class=""><a href="#filters" data-toggle="tab" aria-expanded="false">Filters</a></li>
+              <li class=""><a href="#conditions" data-toggle="tab" aria-expanded="false">Conditions</a></li>
+            </ul>
+            <div id="myTabContent" class="tab-content">
+
+              <!-- Advance tab -->
+              <div class="tab-pane fade active in" id="advanced">
+                <form class="" method="post">
+                  <div class="form-group">
+                    <label class="control-label" for="inputDefault">Default Value</label>
+                    <input type="text" class="form-control" id="inputDefault">
+                  </div>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="control-label" for="inputDefault">Default Value</label>
+                        <select class="form-control">
+                          <option>Inner Html</option>
+                          <option>Link (href)</option>
+                          <option selected>Inner Text</option>
+                          <option>Input Value</option>
+                          <option>Attribute</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="control-label" for="inputDefault">Default Value</label>
+                        <input type="text" class="form-control filled" id="inputDefault">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-3">
+                      <div class="form-group">
+                        <label class="control-label text-center" for="inputDefault">Download</label>
+                        <div class="center">
+                          <label class="checkNew">
+                            <input type="checkbox" checked="checked">
+                            <span class="checkmark"></span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-3">
+                      <div class="form-group">
+                        <label class="control-label text-center" for="inputDefault">Timestamp</label>
+                        <div class="center">
+                          <label class="checkNew">
+                            <input type="checkbox" checked="checked">
+                            <span class="checkmark"></span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-2">
+                      <div class="form-group">
+                        <label class="control-label text-center" for="inputDefault">Hash</label>
+                        <div class="center">
+                          <label class="checkNew">
+                            <input type="checkbox" checked="checked">
+                            <span class="checkmark"></span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="form-group">
+                        <label class="control-label" for="inputDefault">Extension</label>
+                        <input type="text" class="form-control filled" id="inputDefault">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-6">
+                      <div class="form-group text-center">
+                        <label class="control-label " for="inputDefault">Image Recognition</label>
+                        <div class="center">
+                          <label class="checkNew">
+                            <input type="checkbox" checked="checked">
+                            <span class="checkmark"></span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-group">
+                        <label class="control-label " for="inputDefault">Language</label>
+                        <select class="form-control">
+                          <option>English</option>
+                        </select>
+                        <div class="help-block text-right">Formats: bmp, jpg, png, pbm</div>
+                      </div>
+                    </div>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Advance tab End -->
+
+              <div class="tab-pane fade" id="filters">
+                <p>Data Here</p>
+              </div>
+              <div class="tab-pane fade" id="conditions">
+                <p>Data Here 2</p>
+              </div>
+            </div>
+          </div>
+          <div class="bottom-btn">
+            <button class="btn btn-primary">+ Add New Dataset</button>
+            <button class="btn btn-warning">+ Add New Property</button>
+          </div>
+        </div>
+
+        <div class="panelArea">
+          <button class="closePanel-btn"><img src="assets/images/close-bottom.png" alt=""></button>
+          <h6>INSPECTION</h6>
+          <button><img src="assets/images/iconsGear.png" alt=""></button>
+          <button><img src="assets/images/minus.png" alt=""></button>
+          <button><img src="assets/images/full.png" alt=""></button>
+        </div>
+
+        <div class="panelArea gray">
+          <button class="closePanel-btn"><img src="assets/images/close-bottom.png" alt=""></button>
+          <h6>AUTOMATION</h6>
+          <button><img src="assets/images/iconsGear.png" alt=""></button>
+          <button><img src="assets/images/minus.png" alt=""></button>
+          <button><img src="assets/images/full.png" alt=""></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ~~~~~ Left panel End   ~~~~~~~ -->
+
+    <!-- ^^^^ Bottom panel start   ^^^^^^ -->
+    <div class="bottomBarArea">
+      <div class="save-btn">
+        <button>Save</button>
+      </div>
+      <div class="panelArea">
+        <button><img src="assets/images/close-bottom.png" alt=""></button>
+        <h6>Results</h6>
+        <button><img src="assets/images/iconsGear.png" alt=""></button>
+        <button><img src="assets/images/minus.png" alt=""></button>
+        <button><img src="assets/images/full.png" alt=""></button>
+      </div>
+      <table class="table tableFill">
+        <thead class="thead-dark">
+          <tr>
+            <th scope="col">IMAGE URL</th>
+            <th scope="col">TITLE</th>
+            <th scope="col">PRICE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="img-url">https://m.media-amazon.com/images/W/WEBP_402378-T1/images/I/81WnMBnbWSL._AC_UL320_.jpg
+            </td>
+            <td>New Balance Men's Made in Us 990 V5 Sneaker</td>
+            <td>$120.99</td>
+          </tr>
+          <tr>
+            <td class="img-url">https://m.media-amazon.com/images/W/WEBP_402378-T1/images/I/41l2imvuWJL._AC_UL320_.jpg
+            </td>
+            <td>Etnies Men's Jameson 2 ECO Skateboarding Shoe</td>
+            <td>$67.74</td>
+          </tr>
+          <!-- <tr>
+            <td>https://m.media-amazon.com/images/W/WEBP_402378-T1/images/I/41l2imvuWJL._AC_UL320_.jpg</td>
+            <td>Timberland Men's Groveton LTT Chukka Leather & Fabric Sneaker</td>
+            <td>$105.00</td>
+          </tr> -->
+        </tbody>
+      </table>
+    </div>
+    <!-- ^^^^ Bottom panel end   ^^^^^^ -->
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="assets/js/index.js" type="text/javascript"></script>
+  <script src="assets/js/bootstrap" type="text/javascript"></script>
+
+  <script>
+    (function (w, d, s) {
+      var a = d.getElementsByTagName('head')[0];
+      var r = d.createElement('script');
+      r.async = 1;
+      r.src = s;
+      r.setAttribute('id', 'usetifulScript');
+      r.dataset.token = "1ee605e06ed634cbbde995ee7f6496a7";
+      a.appendChild(r);
+    })(window, document, "https://www.usetiful.com/dist/usetiful.js");</script>
+
+  <!-- Usetiful script end -->
+</body>
+
+</html>

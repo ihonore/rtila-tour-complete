@@ -1,0 +1,431 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  height: 100vh;
+}
+
+/* Tables Design */
+.table {
+  background: #f9f9f9;
+  border-radius: 25px 25px 0 0;
+  overflow: hidden;
+}
+.thead-dark {
+  background: #555a5e;
+}
+.thead-dark th {
+  color: #fff;
+}
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > tfoot > tr > th,
+.table > thead > tr > td,
+.table > tbody > tr > td,
+.table > tfoot > tr > td {
+  border-top-color: #555a5e;
+  padding: 12px 25px;
+}
+.table > thead > tr > th,
+.table > tbody > tr > th {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.table > thead > tr > td,
+.table > tbody > tr > td,
+.table > tfoot > tr > td {
+  font-weight: 300;
+}
+.table > thead > tr > th {
+  border-bottom: 0px solid #dddddd;
+}
+/* Bottom Area */
+.bottomBarArea {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  z-index: 210;
+}
+.save-btn {
+  background: white;
+  position: absolute;
+  right: 3rem;
+  bottom: 15rem;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 1);
+  padding: 0.5rem 1rem;
+}
+.save-btn button {
+  font-weight: 600;
+  padding: 0.2rem 2rem;
+  font-size: 1.5rem;
+}
+.bottomBarArea .table {
+  margin: 0;
+}
+.panelArea {
+  background: #2e7cfa;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 15px 15px 0 0;
+  padding: 5px 15px;
+  left: 50%;
+  position: absolute;
+  top: -31px;
+  transform: translateX(-50%);
+}
+.panelArea button {
+  background: none;
+  border: 0;
+}
+.panelArea button img {
+  max-height: 15px;
+}
+.panelArea h6 {
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #fff;
+  padding: 0px 10px;
+  margin: 0;
+}
+/* Left Bar */
+.leftPanel {
+  background: #f9f9f9;
+  padding: 15px 0 0;
+  border-radius: 0 30px 30px 0;
+  padding-top: 15px;
+  width: 400px;
+  height: 85vh;
+  position: relative;
+  z-index: 1;
+}
+/* .leftPanel .panel-dynamic {
+  display: none;
+} */
+.open {
+  display: block !important;
+}
+.close {
+  display: none !important;
+}
+.gray {
+  color: #f8f8f8;
+}
+.tabingArea .nav.nav-tabs {
+  border-bottom: 4px solid #42494f;
+  padding-left: 15px;
+}
+.tabingArea .nav.nav-tabs li a {
+  border: 2px solid #42494f;
+  margin-right: 0;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 0px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #42494f;
+  position: relative;
+}
+.tabingArea .nav.nav-tabs li.active a {
+  color: #fff;
+  background: #42494f;
+  border-color: transparent;
+}
+.tabingArea .nav.nav-tabs li.active a::before {
+  content: '';
+  background: url(../images/tableft.png) center center no-repeat;
+  width: 12px;
+  height: 15px;
+  position: absolute;
+  left: -13px;
+  bottom: -4px;
+  background-size: 100%;
+}
+.tabingArea .nav.nav-tabs li.active a::after {
+  content: '';
+  background: url(../images/tabRight.png) center center no-repeat;
+  width: 12px;
+  height: 15px;
+  position: absolute;
+  right: -13px;
+  bottom: -4px;
+  background-size: 100%;
+}
+.tabingArea .nav.nav-tabs li.active {
+  position: relative;
+  z-index: 2;
+}
+.tab-content {
+  padding: 15px;
+}
+.badge {
+  background: #f3582b;
+  border: 2px solid #fff;
+  position: absolute;
+  top: -5px;
+  width: 20px;
+  height: 20px;
+  z-index: 9;
+  border-radius: 50%;
+  right: -5px;
+  padding: 0px;
+  opacity: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.badge img {
+  max-width: 50%;
+  line-height: 1;
+  display: block;
+}
+.filesArea.badge {
+  right: auto;
+  left: -10px;
+}
+.close.badge {
+  padding-top: 1px;
+}
+.form-control {
+  height: 30px;
+  padding: 10px;
+  font-size: 13px;
+  color: #42494f;
+  border: 2px solid #42494f;
+  border-radius: 5px;
+  box-shadow: none;
+  font-weight: 400;
+}
+.form-control:focus {
+  border-color: #2e7cfa;
+  outline: 0;
+  box-shadow: none;
+}
+.well {
+  background: #e2e2e2;
+  border: 0;
+  padding: 10px 15px;
+  box-shadow: none;
+  border-radius: 5px;
+}
+.countData {
+  position: relative;
+  background: #3381fc;
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+#datasheet .input-group .input-group-btn {
+  padding-left: 10px;
+}
+#datasheet .input-group .input-group-btn .btn {
+  border-radius: 5px;
+  background: #f94b4b;
+  border: 2px solid #f94b4b;
+  height: 30px;
+  padding: 5px 10px;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+}
+#datasheet .input-group .input-group-btn .btn img {
+  max-height: 10px;
+  margin-right: 5px;
+}
+#datasheet .input-group .form-control {
+  border-radius: 5px;
+}
+#datasheet .input-group {
+  margin-bottom: 10px;
+}
+.form-control::-webkit-input-placeholder {
+  /* Chrome/Opera/Safari */
+  color: #42494f;
+  opacity: 1;
+}
+.form-control::-moz-placeholder {
+  /* Firefox 19+ */
+  color: #42494f;
+  opacity: 1;
+}
+.form-control:-ms-input-placeholder {
+  /* IE 10+ */
+  color: #42494f;
+  opacity: 1;
+}
+.form-control:-moz-placeholder {
+  /* Firefox 18- */
+  color: #42494f;
+  opacity: 1;
+}
+select.form-control {
+  padding: 0 10px;
+}
+.form-control.filled {
+  border: 2px solid #e6e6e6;
+  background: #e6e6e6;
+}
+.text-center {
+  text-align: center;
+}
+.center {
+  text-align: center;
+  margin: 5px auto 0;
+  width: 20px;
+}
+/* Customize the label (the container) */
+.checkNew {
+  display: block;
+  position: relative;
+  padding-left: 0px;
+  margin-bottom: 0px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+/* Hide the browser's default checkbox */
+.checkNew input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+/* Create a custom checkbox */
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 20px;
+  width: 20px;
+  background-color: #eee;
+  border-radius: 5px;
+}
+/* On mouse-over, add a grey background color */
+.checkNew:hover input ~ .checkmark {
+  background-color: #ccc;
+}
+/* When the checkbox is checked, add a blue background */
+.checkNew input:checked ~ .checkmark {
+  background-color: #3381fc;
+}
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+  content: '';
+  position: absolute;
+  display: none;
+}
+/* Show the checkmark when checked */
+.checkNew input:checked ~ .checkmark:after {
+  display: block;
+  border-color: #fff;
+}
+/* Style the checkmark/indicator */
+.checkNew .checkmark:after {
+  left: 7px;
+  top: 5px;
+  width: 5px;
+  height: 10px;
+  border: solid #999;
+  border-width: 0 3px 3px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+  display: block;
+}
+.help-block {
+  font-size: 9px;
+}
+.text-right {
+  text-align: right;
+}
+.bottom-btn .btn {
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.bottom-btn {
+  padding: 20px 15px;
+  border-top: 1px solid #42494f;
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftPanel .panelArea {
+  top: 25%;
+  left: auto;
+  right: -127px;
+  transform: rotate(90deg);
+}
+.leftPanel .panelArea.gray {
+  top: calc(25% + 230px);
+  background: #555a5e;
+  right: -130px;
+}
+
+.leftPanel .well.message {
+  font-size: 1.4rem;
+  font-weight: 500;
+  /* color: #42494f; */
+  width: 90%;
+  margin: 1rem auto;
+  height: 150px;
+}
+
+.leftPanel .well.message button {
+  border-radius: 5px;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+}
+
+.panel-modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  display: none;
+}
+/* .whole-container {
+  position: relative;
+  height: 100vh;
+} */
+.panel-btns {
+  z-index: 500;
+}
+.panel-btns .open-panel-btn {
+  transform: rotate(180deg);
+}
+.panel-btns .panelArea {
+  position: absolute;
+  top: 21rem;
+  left: -10rem;
+  transform: rotate(90deg);
+  cursor: pointer;
+}
+.panel-btns .panelArea.gray {
+  top: calc(21rem + 230px);
+  background: #555a5e;
+  left: -10.3rem;
+}
+
+.second_nav {
+  display: none;
+}
+.yellow-border {
+  border: 5px solid rgb(250, 208, 21);
+}
+.green-border {
+  border: 5px solid rgb(37, 189, 7);
+}
+
+.black {
+  color: black;
+}

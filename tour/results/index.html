@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../custom theme/bootstrap.css" media="screen" />
+  <link rel="stylesheet" href="../css/custom.css" />
+  <link rel="stylesheet" href="../css/root.css" />
+  <title>RTILA-Home</title>
+</head>
+
+<body>
+  <div class="layout-container">
+    <div class="left-container">
+
+      <!-- Sidebar -->
+      <div class="side-menu-container">
+        <div class="side-menu-panel">
+          <div class="site-identity">
+            <div class="arrow-icon">
+              <img src="../assets//images/arrow-icon.svg" alt="arrow icon" />
+            </div>
+            <div class="logo">
+              <img src="../assets/images/logo.svg" alt="RTILA logo" />
+            </div>
+          </div>
+          <div class="menu-actions-container">
+            <div class="menu">
+              <ul>
+                <div class="menu-item">
+                  <a href="../">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/Home.svg" alt="Home icon" />
+                      </div>
+                      <div class="menu-text">Home </div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../projects">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/projects.svg" alt="projects icon" />
+                      </div>
+                      <div class="menu-text">Projects</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../bots">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/bots.svg" alt="bots icon" />
+                      </div>
+                      <div class="menu-text">Bots</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../results">
+                    <li class="active">
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/results.svg" alt="results icon" />
+                      </div>
+                      <div class="menu-text">Results</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../profiles">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/profiles.svg" alt="profiles icon" />
+                      </div>
+                      <div class="menu-text">Profiles</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../licensing">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/licensing.svg" alt="licensing icon" />
+                      </div>
+                      <div class="menu-text">Licensing</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../preferences">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/preferences.svg" alt="preferences icon" />
+                      </div>
+                      <div class="menu-text">Preferences</div>
+                    </li>
+                  </a>
+                </div>
+              </ul>
+            </div>
+            <div class="bottom-actions menu">
+              <div class="wave-svg">
+                <img src="../assets//images/wave2.svg" alt="wave svg" />
+              </div>
+              <ul>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon">
+                      <img src="../assets/images/Add icon.svg" alt="plus icon" />
+                    </div>
+                    <div class="menu-text text-warning">Add New</div>
+                  </li>
+                </div>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon">
+                      <img src="../assets/images/connection sheets.svg" alt="attachement icon" />
+                    </div>
+                    <div class="menu-text">Connect sheets</div>
+                  </li>
+                </div>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon">
+                      <img src="../assets/images/bell icon.svg" alt="bell icon" />
+                    </div>
+                    <div class="menu-text">Notifications</div>
+                  </li>
+                </div>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon avatar">
+                      <img src="../assets/images/dummy-profile.png" alt="results icon" />
+                    </div>
+                    <div class="menu-text">My Account</div>
+                  </li>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar End -->
+      <div class="auxiliary-container">
+        <div class="auxiliary-panel">
+          <div class="title-container">
+            <div class="title-icon">
+              <img src="../assets//images/results.svg" alt="" />
+            </div>
+            <div class="title">Results</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="right-container">
+      <div class="container-fluid">
+        <!-- <div class="topbar"></div> -->
+        <div class="content">
+          <!-- Data table -->
+          <table class="table table-striped table-hover" style="color: var(--color-light-black)">
+            <thead>
+              <tr class="thead">
+                <th scope="col">#</th>
+                <th scope="col">Project ID</th>
+                <th scope="col">Mode</th>
+                <th scope="col">Rows</th>
+                <th scope="col">Completed At</th>
+                <th scope="col">Duration</th>
+                <th scope="col">
+                  <button class="btn btn-secondary">CLEAR ALL</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>8 (show requests)</td>
+                <td>Sep 13 2022 6:48:45 PM</td>
+                <td>00:01:20</td>
+                <td>
+                  <button class="btn btn-primary" data-toggle="modal" data-target="#resultsModal">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>149</td>
+                <td>58</td>
+                <td>Manual</td>
+                <td>31 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>130</td>
+                <td>12</td>
+                <td>Manual</td>
+                <td>5 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr class="table-active">
+                <td>150</td>
+                <td>49</td>
+                <td>Manual</td>
+                <td>4 (show requests)</td>
+                <td>Jul 15 2022 6:48:45 AM</td>
+                <td>00:00:20</td>
+                <td>
+                  <button class="btn btn-primary">
+                    <i class="glyphicon glyphicon-eye-open"></i>&nbsp; Preview
+                  </button>
+                  <button class="btn btn-secondary">
+                    <i class="glyphicon glyphicon-trash"></i>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="text-right">
+            <button class="btn btn-older">
+              OLDER
+              <i class="glyphicon glyphicon-chevron-right" style="color: var(--color-primary-variant)"></i>
+            </button>
+          </div>
+
+          <!-- Data table -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results modal start -->
+
+  <div class="modal fade" id="resultsModal">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <!-- <div class="modal-header">
+          <h5 class="modal-title">Modal title</h5>
+        </div> -->
+        <div class="modal-body">
+          <table class="table table-striped table-hover text-primary">
+            <thead class="thead-dark">
+              <tr>
+                <th scope="col">IMAGE URL</th>
+                <th scope="col">TITLE</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="img-url">
+                  https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL320_.jpg
+                </td>
+                <td>PUMA Unisex-Adult Axelion Cross-Trainer</td>
+              </tr>
+              <tr>
+                <td class="img-url">
+                  https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL321_.jpg
+                </td>
+                <td>New Balance Men's Made in Us 990 V5 Sneaker</td>
+              </tr>
+              <tr>
+                <td>https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL322_.jpg</td>
+                <td>Etnies Men's Jameson 2 ECO Skateboarding Shoe</td>
+              </tr>
+              <tr>
+                <td>https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL323_.jpg</td>
+                <td>Timberland Men's Groveton LTT Chukka Leather & Fabric Sneaker</td>
+              </tr>
+              <tr>
+                <td>https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL324_.jpg</td>
+                <td>Cole Haan Men's Grand Crosscourt Wingtip Sneaker</td>
+              </tr>
+              <tr>
+                <td>https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL325_.jpg</td>
+                <td>Allen Edmonds Men's Alpha Lace-up Sneaker</td>
+              </tr>
+              <tr>
+                <td>https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL326_.jpg</td>
+                <td>HARLEY-DAVIDSON FOOTWEAR Men's Roarke-m</td>
+              </tr>
+              <tr>
+                <td>https://m.media-amazon.com/images/81WnMBnbWSL._AC_UL327_.jpg</td>
+                <td>Timberland Men's Groveton LTT Chukka Leather & Fabric Sneaker</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="row divider">
+            <div class="col-md-7">
+              <small>(8 results found)</small>
+            </div>
+            <div class="col-md-5">
+              <div class="row">
+                <div class="col-md-7">
+                  <select class="form-control">
+                    <option value="dataset1">Dataset #1</option>
+                  </select>
+                </div>
+                <div class="col-md-5">
+                  <input class="form-control" value="12" type="number">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+
+          <span class="dropdown" id="exportDropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" id="exportDropdownBtn" data-toggle="dropdown">
+              <span class="glyphicon glyphicon-download-alt"></span> Export <span class="caret"></span>
+            </button>
+            <ul class="dropdown-menu" role="menu" aria-labelledby="exportDropdownBtn">
+              <li role="presentation" class="menu-item">CSV</li>
+              <li role="presentation" class="menu-item">JSON</li>
+              <li role="presentation" class="menu-item">HTML</li>
+            </ul>
+          </span>
+          <button type="button" class="btn btn-secondary" data-dismiss="modal"><span
+              class="glyphicon glyphicon-remove"></span> Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results modal end -->
+
+  <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
+  <script src="../js/bootstrap.min.js"></script>
+  <script src="../js/custom.js"></script>
+
+  <!-- Usetiful script start -->
+  <script>
+    (function (w, d, s) {
+      var a = d.getElementsByTagName('head')[0];
+      var r = d.createElement('script');
+      r.async = 1;
+      r.src = s;
+      r.setAttribute('id', 'usetifulScript');
+      r.dataset.token = "1ee605e06ed634cbbde995ee7f6496a7";
+      a.appendChild(r);
+    })(window, document, "https://www.usetiful.com/dist/usetiful.js");
+  </script>
+
+  <!-- Usetiful script end -->
+</body>
+
+</html>

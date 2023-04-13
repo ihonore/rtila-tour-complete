@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../custom theme/bootstrap.css" media="screen" />
+  <link rel="stylesheet" href="../css/custom.css" />
+  <link rel="stylesheet" href="../css/root.css" />
+  <title>RTILA-Preferences</title>
+</head>
+
+<body>
+  <div class="layout-container preferences-section">
+    <div class="left-container">
+      <!-- Sidebar -->
+      <div class="side-menu-container">
+        <div class="side-menu-panel">
+          <div class="site-identity">
+            <div class="arrow-icon">
+              <img src="../assets//images/arrow-icon.svg" alt="arrow icon" />
+            </div>
+            <div class="logo">
+              <img src="../assets/images/logo.svg" alt="RTILA logo" />
+            </div>
+          </div>
+          <div class="menu-actions-container">
+            <div class="menu">
+              <ul>
+                <div class="menu-item">
+                  <a href="../">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/Home.svg" alt="Home icon" />
+                      </div>
+                      <div class="menu-text">Home </div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../projects">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/projects.svg" alt="projects icon" />
+                      </div>
+                      <div class="menu-text">Projects</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../bots">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/bots.svg" alt="bots icon" />
+                      </div>
+                      <div class="menu-text">Bots</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../results">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/results.svg" alt="results icon" />
+                      </div>
+                      <div class="menu-text">Results</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../profiles">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/profiles.svg" alt="profiles icon" />
+                      </div>
+                      <div class="menu-text">Profiles</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../licensing">
+                    <li>
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/licensing.svg" alt="licensing icon" />
+                      </div>
+                      <div class="menu-text">Licensing</div>
+                    </li>
+                  </a>
+                </div>
+                <div class="menu-item">
+                  <a href="../preferences">
+                    <li class="active">
+                      <div class="menu-icon">
+                        <img class="filter-on-hover" src="../assets/images/preferences.svg" alt="preferences icon" />
+                      </div>
+                      <div class="menu-text">Preferences</div>
+                    </li>
+                  </a>
+                </div>
+              </ul>
+            </div>
+            <div class="bottom-actions menu">
+              <div class="wave-svg">
+                <img src="../assets//images/wave2.svg" alt="wave svg" />
+              </div>
+              <ul>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon">
+                      <img src="../assets/images/Add icon.svg" alt="plus icon" />
+                    </div>
+                    <div class="menu-text text-warning">Add New</div>
+                  </li>
+                </div>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon">
+                      <img src="../assets/images/connection sheets.svg" alt="attachement icon" />
+                    </div>
+                    <div class="menu-text">Connect sheets</div>
+                  </li>
+                </div>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon">
+                      <img src="../assets/images/bell icon.svg" alt="bell icon" />
+                    </div>
+                    <div class="menu-text">Notifications</div>
+                  </li>
+                </div>
+                <div class="menu-item">
+                  <li>
+                    <div class="menu-icon avatar">
+                      <img src="../assets/images/dummy-profile.png" alt="results icon" />
+                    </div>
+                    <div class="menu-text">My Account</div>
+                  </li>
+                </div>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- sidebar End -->
+
+      <div class="auxiliary-container">
+        <div class="auxiliary-panel">
+          <div class="title-container">
+            <div class="title-icon">
+              <img src="../assets/images/preferences.svg" alt="" />
+            </div>
+            <div class="title">Preferences</div>
+          </div>
+          <div class="container-fluid">
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="right-container">
+      <div class="container-fluid">
+        <div class="topbar container-fluid">
+          <div>
+            <span class="glyphicon glyphicon-triangle-right"></span> General
+          </div>
+        </div>
+        <div class="content">
+          <div class="row container">
+            <div class="col-md-10">
+
+              <!-- Data table -->
+              <p>Language</p>
+              <table class="table table-striped table-hover" style="color: var(--color-light-black)">
+
+                <tbody>
+                  <tr class="table-active">
+                    <td>
+                      <select name="language" id="language">
+                        <option value="english">English</option>
+                        <option value="taiwanese">Taiwanese</option>
+                        <option value="spanish">Spanish</option>
+                        <option value="french">French</option>
+                      </select>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Executable</strong><br> Microsoft Edge, Google Chrome or Chromium Path</td>
+
+                  </tr>
+                  <tr>
+                    <td>
+                      <label for="chooseFile" class="form-label mt-4 choose-file">Choose File</label>
+                      <input class="form-control" type="file" id="chooseFile" type="file">
+                    </td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://www.google.com/chrome/" target="_blank" class="btn btn-primary"><span
+                          class="glyphicon glyphicon-circle-arrow-down"></span>&nbsp;
+                        GOOGLE CHROME</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://www.chromium.org/getting-involved/download-chromium/" target="_blank"
+                        class="btn btn-primary"><span class="glyphicon glyphicon-circle-arrow-down"></span>&nbsp;
+                        CHROMIUM</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <a href="https://www.microsoft.com/en-us/edge" target="_blank" class="btn btn-primary"><span
+                          class="glyphicon glyphicon-circle-arrow-down"></span>&nbsp;
+                        EDGE</a>
+                    </td>
+                  </tr>
+
+                </tbody>
+              </table>
+
+              <!-- Table End -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
+      <script src="../js/bootstrap.min.js"></script>
+      <script src="../js/custom.js"></script>
+
+      <!-- Usetiful script start -->
+      <script>
+        (function (w, d, s) {
+          var a = d.getElementsByTagName('head')[0];
+          var r = d.createElement('script');
+          r.async = 1;
+          r.src = s;
+          r.setAttribute('id', 'usetifulScript');
+          r.dataset.token = "1ee605e06ed634cbbde995ee7f6496a7";
+          a.appendChild(r);
+        })(window, document, "https://www.usetiful.com/dist/usetiful.js");</script>
+
+      <!-- Usetiful script end -->
+</body>
+
+</html>
